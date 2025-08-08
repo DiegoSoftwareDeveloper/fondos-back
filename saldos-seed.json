@@ -1,0 +1,12 @@
+{
+  "Saldos": [
+    {
+      "PutRequest": {
+        "Item": {
+          "UsuarioId": { "S": "1" },
+          "Saldo": { "N": "500000" }
+        }
+      }
+    }
+  ]
+}

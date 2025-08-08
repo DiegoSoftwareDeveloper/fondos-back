@@ -1,0 +1,67 @@
+# ============================
+# Build y binarios
+# ============================
+bin/
+obj/
+out/
+*.exe
+*.dll
+*.log
+*.pdb
+
+# ============================
+# Configuración de usuario
+# ============================
+.vscode/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ============================
+# Sistema operativo
+# ============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================
+# Archivos de publicación
+# ============================
+publish/
+*.Publish.xml
+
+# ============================
+# Paquetes y dependencias
+# ============================
+packages/
+*.nupkg
+*.snupkg
+
+# ============================
+# Configuraciones locales
+# ============================
+.env
+*.launch.json
+
+# ============================
+# Logs y datos temporales
+# ============================
+*.log
+*.tmp
+
+# ============================
+# IDEs
+# ============================
+.idea/
+.ReSharper*/
+*.resharper
+*.DotSettings.user
+
+# ============================
+# Infraestructura (permitida)
+# ============================
+!infra.yml
+!README.md

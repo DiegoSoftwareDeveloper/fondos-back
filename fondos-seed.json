@@ -1,0 +1,54 @@
+{
+  "Fondos": [
+    {
+      "PutRequest": {
+        "Item": {
+          "Id": { "N": "1" },
+          "Nombre": { "S": "FPV_EL CLIENTE_RECAUDADORA" },
+          "MontoMinimo": { "N": "75000" },
+          "Categoria": { "S": "FPV" }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "Id": { "N": "2" },
+          "Nombre": { "S": "FPV_EL CLIENTE_ECOPETROL" },
+          "MontoMinimo": { "N": "125000" },
+          "Categoria": { "S": "FPV" }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "Id": { "N": "3" },
+          "Nombre": { "S": "DEUDAPRIVADA" },
+          "MontoMinimo": { "N": "50000" },
+          "Categoria": { "S": "FIC" }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "Id": { "N": "4" },
+          "Nombre": { "S": "FDO-ACCIONES" },
+          "MontoMinimo": { "N": "250000" },
+          "Categoria": { "S": "FIC" }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "Id": { "N": "5" },
+          "Nombre": { "S": "FPV_EL CLIENTE_DINAMICA" },
+          "MontoMinimo": { "N": "100000" },
+          "Categoria": { "S": "FPV" }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi", "FondosApi\FondosApi.csproj", "{E2DE499B-1B82-49E9-BACE-1025013C71CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi.Core", "FondosApi.Core\FondosApi.Core.csproj", "{E1CE113A-CFCE-4F66-8277-FBD13FEACB7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi.Application", "FondosApi.Application\FondosApi.Application.csproj", "{BF2C2170-F1DE-411C-82AC-E9DAC38F541A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi.Infrastructure", "FondosApi.Infrastructure\FondosApi.Infrastructure.csproj", "{4B9DEA6F-593C-4D61-8966-3AF692FB9F7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi.Tests", "FondosApi.Tests\FondosApi.Tests.csproj", "{7350A5B0-65FA-4121-9912-6A33ED5B08C4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		infra.yml = infra.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FondosApi.Contracts", "FondosApi.Contracts\FondosApi.Contracts.csproj", "{8BB7365F-C92A-4167-B8B6-B9BEFD99993E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DataSeed", "DataSeed", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		fondos-seed.json = fondos-seed.json
+		saldos-seed.json = saldos-seed.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2DE499B-1B82-49E9-BACE-1025013C71CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2DE499B-1B82-49E9-BACE-1025013C71CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2DE499B-1B82-49E9-BACE-1025013C71CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2DE499B-1B82-49E9-BACE-1025013C71CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1CE113A-CFCE-4F66-8277-FBD13FEACB7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1CE113A-CFCE-4F66-8277-FBD13FEACB7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1CE113A-CFCE-4F66-8277-FBD13FEACB7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1CE113A-CFCE-4F66-8277-FBD13FEACB7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF2C2170-F1DE-411C-82AC-E9DAC38F541A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF2C2170-F1DE-411C-82AC-E9DAC38F541A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF2C2170-F1DE-411C-82AC-E9DAC38F541A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF2C2170-F1DE-411C-82AC-E9DAC38F541A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B9DEA6F-593C-4D61-8966-3AF692FB9F7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B9DEA6F-593C-4D61-8966-3AF692FB9F7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B9DEA6F-593C-4D61-8966-3AF692FB9F7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B9DEA6F-593C-4D61-8966-3AF692FB9F7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7350A5B0-65FA-4121-9912-6A33ED5B08C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7350A5B0-65FA-4121-9912-6A33ED5B08C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7350A5B0-65FA-4121-9912-6A33ED5B08C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7350A5B0-65FA-4121-9912-6A33ED5B08C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BB7365F-C92A-4167-B8B6-B9BEFD99993E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BB7365F-C92A-4167-B8B6-B9BEFD99993E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BB7365F-C92A-4167-B8B6-B9BEFD99993E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BB7365F-C92A-4167-B8B6-B9BEFD99993E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69C2C24F-F226-40E0-9EE5-34FDBE2AC05E}
+	EndGlobalSection
+EndGlobal
