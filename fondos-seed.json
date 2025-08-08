@@ -3,50 +3,55 @@
     {
       "PutRequest": {
         "Item": {
-          "Id": { "N": "1" },
+          "Id": { "S": "1" },
           "Nombre": { "S": "FPV_EL CLIENTE_RECAUDADORA" },
-          "MontoMinimo": { "N": "75000" },
-          "Categoria": { "S": "FPV" }
+          "MontoMinimo": { "N": "75000.00" },
+          "Categoria": { "S": "FPV" },
+          "CanalNotificacion": { "S": "email" }
         }
       }
     },
     {
       "PutRequest": {
         "Item": {
-          "Id": { "N": "2" },
+          "Id": { "S": "2" },
           "Nombre": { "S": "FPV_EL CLIENTE_ECOPETROL" },
-          "MontoMinimo": { "N": "125000" },
-          "Categoria": { "S": "FPV" }
+          "MontoMinimo": { "N": "125000.00" },
+          "Categoria": { "S": "FPV" },
+          "CanalNotificacion": { "S": "sms" }
         }
       }
     },
     {
       "PutRequest": {
         "Item": {
-          "Id": { "N": "3" },
+          "Id": { "S": "3" },
           "Nombre": { "S": "DEUDAPRIVADA" },
-          "MontoMinimo": { "N": "50000" },
-          "Categoria": { "S": "FIC" }
+          "MontoMinimo": { "N": "50000.00" },
+          "Categoria": { "S": "FIC" },
+          "CanalNotificacion": { "S": "email" }
         }
       }
     },
     {
       "PutRequest": {
         "Item": {
-          "Id": { "N": "4" },
+          "Id": { "S": "4" },
           "Nombre": { "S": "FDO-ACCIONES" },
-          "MontoMinimo": { "N": "250000" },
-          "Categoria": { "S": "FIC" }
+          "MontoMinimo": { "N": "250000.00" },
+          "Categoria": { "S": "FIC" },
+          "CanalNotificacion": { "S": "whatsapp" }
         }
       }
     },
     {
       "PutRequest": {
         "Item": {
-          "Id": { "N": "5" },
+          "Id": { "S": "5" },
           "Nombre": { "S": "FPV_EL CLIENTE_DINAMICA" },
-          "MontoMinimo": { "N": "100000" },
-          "Categoria": { "S": "FPV" }
+          "MontoMinimo": { "N": "100000.00" },
+          "Categoria": { "S": "FPV" },
+          "CanalNotificacion": { "S": "sms" }
         }
       }
     }
